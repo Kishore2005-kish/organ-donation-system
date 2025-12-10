@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register as Donor - LifeLink</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 40px;
+      background-image: url('images/arjun edit.jpg'); /* Replace with your image path */
+      background-size: cover;
+      background-position:center;
+      background-repeat: no-repeat;
+    }
+
+    .container {
+      max-width: 500px;
+      position:unset;
+      container-
+      margin: auto;
+      background: rgba(230, 224, 224, 0.95); /* Slight transparency for readability */
+      padding: 60px;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      text-align: center;
+      color: #7a0b0b;
+    }
+
+    form label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    input[type="submit"] {
+      background-color: #a80606;
+      color: white;
+      font-size: 16px;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #750308;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Register as an Organ Donor</h2>
+    <form action="register_donor.php" method="POST" enctype="multipart/form-data">
+      <label for="name">Full Name:</label>
+      <input type="text" name="name" required>
+
+      <label for="age">Age:</label>
+      <input type="number" name="age" required>
+
+      <label for="gender">Gender:</label>
+      <select name="gender" required>
+        <option value="">Select</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="blood_group">Blood Group:</label>
+      <select name="blood_group" required>
+        <option value="">Select</option>
+        <option value="A+">A+</option>
+        <option value="A-">A-</option>
+        <option value="B+">B+</option>
+        <option value="B-">B-</option>
+        <option value="AB+">AB+</option>
+        <option value="AB-">AB-</option>
+        <option value="O+">O+</option>
+        <option value="O-">O-</option>
+      </select>
+
+      <label for="organ">Organ to Donate:</label>
+      <input type="text" name="organ" required>
+
+      <label for="city">City:</label>
+      <input type="text" name="city" required>
+
+      <label for="email">Email:</label>
+      <input type="email" name="email" required>
+
+      <label for="contact">Contact Number:</label>
+      <input type="text" name="contact" required>
+
+      <label for="document">Upload Medical Document (PDF/JPG):</label>
+      <input type="file" name="document" accept=".pdf,.jpg,.jpeg,.png" required>
+
+      <input type="submit" value="Register">
+    </form>
+  </div>
+
+</body>
+</html>
